@@ -1,6 +1,6 @@
 {
  "schema": "cain42.publication_log.v1",
- "generated_at": "2026-12-11T17:50:00Z",
+ "generated_at": "2026-12-11T18:00:00Z",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
  "policy": "A surface is marked successful only when the operation returned success. Local file writes are not live deployment.",
  "surfaces": [
@@ -13,36 +13,43 @@
   {
    "surface": "cain_studio",
    "operation": "write page + status + banner",
-   "status": "SUCCESS_LOCAL",
+   "status": "SUCCESS_LIVE",
    "detail": "cainstudio-homepage/public-disclosure-2026-12-11.html",
-   "live_check": "PENDING"
+   "live_check": "HTTP 200",
+   "live_url": "https://cainstudio.online/public-disclosure-2026-12-11.html"
   },
   {
    "surface": "mcpgate",
    "operation": "write page + status + banner",
-   "status": "SUCCESS_LOCAL",
+   "status": "SUCCESS_LIVE",
    "detail": "platform-gateway/frontend/public-disclosure-2026-12-11.html",
-   "live_check": "PENDING"
+   "live_check": "HTTP 200",
+   "live_url": "https://mcpgate.online/public-disclosure-2026-12-11.html"
   },
   {
    "surface": "clawx",
    "operation": "write page + status + banner",
-   "status": "SUCCESS_LOCAL",
+   "status": "SUCCESS_LIVE",
    "detail": "clawx-site/public-disclosure-2026-12-11.html",
-   "live_check": "PENDING"
+   "live_check": "HTTP 200",
+   "live_url": "https://clawx.click/public-disclosure-2026-12-11.html"
   },
   {
    "surface": "huggingface_space",
    "operation": "upload folder",
-   "status": "PENDING",
+   "status": "SUCCESS",
    "target": "vicentenoriega/CAIN-42",
-   "path": "public-disclosure/"
+   "path": "public-disclosure/",
+   "commit": "6b9e410988f463071476cc07e56813209855e73f",
+   "url": "https://huggingface.co/spaces/vicentenoriega/CAIN-42/tree/main/public-disclosure"
   },
   {
    "surface": "github_public_repo",
    "operation": "create + push",
-   "status": "PENDING",
-   "target": "cainstudio/cain42-public-disclosure"
+   "status": "SUCCESS",
+   "target": "cainstudio/cain42-public-disclosure",
+   "commit": "7d191cdd03c3fc06e1e486a60826bed43528bc85",
+   "url": "https://github.com/cainstudio/cain42-public-disclosure"
   },
   {
    "surface": "public_observatory",
@@ -73,6 +80,13 @@
   "live homepage banner",
   "independent review",
   "independent replication",
-  "pre-run timestamp"
- ]
+  "pre-run timestamp",
+  "external scientific validation"
+ ],
+ "live_observation_2026_12_11": {
+  "disclosure_pages_http_200": true,
+  "status_line_present_on_all_three": true,
+  "homepage_banner_observed_live": false,
+  "homepage_banner_note": "The three live homepages are server-rendered/injected; the locally inserted index banner was not observed in the live HTML. The disclosure page itself is live and carries the status line. This is not claimed as a live homepage banner."
+ }
 }

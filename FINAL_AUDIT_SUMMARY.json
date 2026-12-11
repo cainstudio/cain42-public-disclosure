@@ -1,6 +1,6 @@
 {
  "schema": "cain42.final_audit_summary.v1",
- "generated_at": "2026-12-11T17:45:00Z",
+ "generated_at": "2026-12-11T18:00:00Z",
  "disclosure_date": "2026-12-11",
  "audit_commit": "19c08b36156357f66a409dc19f1e1cc9d40d5848",
  "branch": "cain42-2027-products",
@@ -218,37 +218,39 @@
    "path": "CAIN42_PUBLIC_DISCLOSURE_2026-12-11"
   },
   "cain_studio": {
-   "status": "LOCAL_PAGE_WRITTEN",
-   "path": "cainstudio-homepage/public-disclosure-2026-12-11.html",
-   "live_check": "PENDING"
+   "status": "SUCCESS_LIVE",
+   "url": "https://cainstudio.online/public-disclosure-2026-12-11.html",
+   "http": 200
   },
   "mcpgate": {
-   "status": "LOCAL_PAGE_WRITTEN",
-   "path": "platform-gateway/frontend/public-disclosure-2026-12-11.html",
-   "live_check": "PENDING"
+   "status": "SUCCESS_LIVE",
+   "url": "https://mcpgate.online/public-disclosure-2026-12-11.html",
+   "http": 200
   },
   "clawx": {
-   "status": "LOCAL_PAGE_WRITTEN",
-   "path": "clawx-site/public-disclosure-2026-12-11.html",
-   "live_check": "PENDING"
+   "status": "SUCCESS_LIVE",
+   "url": "https://clawx.click/public-disclosure-2026-12-11.html",
+   "http": 200
   },
   "huggingface_space": {
-   "status": "PENDING",
-   "target": "vicentenoriega/CAIN-42",
-   "path": "public-disclosure/"
+   "status": "SUCCESS",
+   "url": "https://huggingface.co/spaces/vicentenoriega/CAIN-42/tree/main/public-disclosure",
+   "commit": "6b9e410988f463071476cc07e56813209855e73f"
   },
   "github_public_repo": {
-   "status": "REPO_CREATED",
+   "status": "SUCCESS",
    "url": "https://github.com/cainstudio/cain42-public-disclosure",
-   "push": "PENDING"
+   "commit": "7d191cdd03c3fc06e1e486a60826bed43528bc85"
   },
   "public_observatory": {
-   "status": "BANNER_LINKED",
-   "path": "clawx-site/rsi-observatory.html"
+   "status": "BANNER_LINKED_LOCAL",
+   "path": "clawx-site/rsi-observatory.html",
+   "note": "live homepage banner not observed"
   },
   "public_cockpit": {
-   "status": "BANNER_LINKED",
-   "path": "clawx-site/rsi-cockpit.html"
+   "status": "BANNER_LINKED_LOCAL",
+   "path": "clawx-site/rsi-cockpit.html",
+   "note": "live homepage banner not observed"
   },
   "rsi_evidence_squares": {
    "status": "POINTER_ADDED",

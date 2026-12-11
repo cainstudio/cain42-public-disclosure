@@ -161,18 +161,18 @@ vendor-logged and unverified.
 
 ## 8. Publication status
 
-| Surface | Status |
-|---|---|
-| Local package | Written: `CAIN42_PUBLIC_DISCLOSURE_2026-12-11/` |
-| CAIN Studio | Page + banner written: `cainstudio-homepage/public-disclosure-2026-12-11.html` |
-| MCPGate | Page + banner written: `platform-gateway/frontend/public-disclosure-2026-12-11.html` |
-| ClawX | Page + banner written: `clawx-site/public-disclosure-2026-12-11.html` |
-| Hugging Face Space | Uploaded to `vicentenoriega/CAIN-42` under `public-disclosure/` (see final operation log) |
-| Public GitHub | `https://github.com/cainstudio/cain42-public-disclosure` |
-| Public Observatory | Banner link added to `rsi-observatory.html` |
-| Public Cockpit | Banner link added to `rsi-cockpit.html` |
-| RSI evidence squares | `public_disclosure_2026_12_11` pointer added, history preserved |
-| `CAIN42_PUBLICATION_STATE.json` | Overclaims corrected, previous values preserved |
+| Surface | Status | Verification |
+|---|---|---|
+| Local package | **SUCCESS** | `CAIN42_PUBLIC_DISCLOSURE_2026-12-11/` |
+| CAIN Studio | **SUCCESS (live)** | `https://cainstudio.online/public-disclosure-2026-12-11.html` → HTTP 200, status line present |
+| MCPGate | **SUCCESS (live)** | `https://mcpgate.online/public-disclosure-2026-12-11.html` → HTTP 200, status line present |
+| ClawX | **SUCCESS (live)** | `https://clawx.click/public-disclosure-2026-12-11.html` → HTTP 200, status line present |
+| Hugging Face Space | **SUCCESS** | `vicentenoriega/CAIN-42` under `public-disclosure/`; commit `6b9e4109…` |
+| Public GitHub | **SUCCESS** | `https://github.com/cainstudio/cain42-public-disclosure`; commit `7d191cdd…` |
+| Public Observatory | **LOCAL LINK ONLY** | banner added to `rsi-observatory.html`; live homepage banner not observed |
+| Public Cockpit | **LOCAL LINK ONLY** | banner added to `rsi-cockpit.html`; live homepage banner not observed |
+| RSI evidence squares | **SUCCESS (local)** | `public_disclosure_2026_12_11` pointer added, history preserved |
+| `CAIN42_PUBLICATION_STATE.json` | **SUCCESS (local)** | overclaims corrected, previous values preserved |
 
 A publication is listed as successful only where the operation returned success.
 Local page writes are not the same as a live deployment check; live HTTP results
