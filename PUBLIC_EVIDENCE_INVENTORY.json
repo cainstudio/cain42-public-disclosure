@@ -1,0 +1,343 @@
+{
+ "schema": "cain42.public_evidence_inventory.v1",
+ "generated_at": "2026-12-11T17:30:00Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "audit_commit": "19c08b36156357f66a409dc19f1e1cc9d40d5848",
+ "branch": "cain42-2027-products",
+ "remote": "https://github.com/cainstudio/Cain-42.git",
+ "remote_branch_sha": "23938acdcad3337e0ee0fcd3d4215f20f1890365",
+ "classification_scheme": [
+  "VERIFIED ARTIFACT INTEGRITY",
+  "SUCCESSFUL FRESH REPRODUCTION",
+  "INDEPENDENT OFFLINE REANALYSIS",
+  "INDEPENDENT LIVE-ENGINE REPRODUCTION",
+  "INDEPENDENT SCIENTIFIC REPLICATION",
+  "SUPPORTED PRELIMINARY FINDING",
+  "NOT ESTABLISHED",
+  "FAILED",
+  "BLOCKED",
+  "UNVERIFIED"
+ ],
+ "artifacts": [
+  {
+   "id": "KSR81R-BUNDLE",
+   "title": "KSR-81R autonomous invention bundle",
+   "path": "clawx-site/evidence/ksr81r-autonomous-invention-meta-improvement-2026-12-06",
+   "kind": "experiment_bundle",
+   "classification": "VERIFIED ARTIFACT INTEGRITY",
+   "evidence": {
+    "verifier": "verify_ksr81r_offline.py",
+    "checks": "15/15",
+    "manifest_entries": 66,
+    "merkle_root": "b1b436f131f69e78fafd4a556874eaa44e98ef1324db8d9b88436e6a8dcde0c5",
+    "reproduced_at": "2026-12-11"
+   },
+   "limitations": [
+    "verification report says 65 entries / dce72f5cd62f04e9, so report is stale",
+    "claimed commit a33ac0a48b125eaa810ad86d9411a6718c3bc6f0 does not exist",
+    "engine source partly withheld; no external judge"
+   ],
+   "reported_merkle_root": "dce72f5cd62f04e9",
+   "reported_manifest_entries": 65
+  },
+  {
+   "id": "KSR81R-REPLAY",
+   "title": "KSR-84 same-team KSR-81R engine replay",
+   "path": "publications/repos/cain42-ksr81r-engine-replay/KSR84_KSR81R_ENGINE_REPLAY.json",
+   "kind": "replay",
+   "classification": "SUCCESSFUL FRESH REPRODUCTION",
+   "evidence": {
+    "seeds": [
+     1000,
+     1001,
+     1002,
+     1003,
+     1004,
+     1005,
+     1006,
+     1007
+    ],
+    "arms": 16,
+    "generations": 10,
+    "arms_bit_identical": "15/16",
+    "non_shuffled_mismatches": 0,
+    "shuffled_arm_mismatches": 15,
+    "cause": "Python string hash randomisation in SHUFFLED_FAILURE_MEMORY"
+   },
+   "limitations": [
+    "same team and same frozen source; not independent",
+    "one null control is hash-seed dependent"
+   ]
+  },
+  {
+   "id": "KSR81R-RERUN",
+   "title": "40-seed Termux rerun of KSR-81R",
+   "path": "clawx-site/ksr81r-rerun.json",
+   "kind": "rerun_report",
+   "classification": "UNVERIFIED",
+   "evidence": {
+    "seeds": "40/40",
+    "primary": "14/14",
+    "structural": "2/2",
+    "deterministic_arms": "15/15",
+    "secondary_control_deviations": 6,
+    "device": "Android/Termux"
+   },
+   "limitations": [
+    "raw logs not in the repository; terminal log supplied by FIRME AI CORPORATION",
+    "no signed reviewer report; runner identity and independence unconfirmed",
+    "same frozen code, not a new implementation"
+   ]
+  },
+  {
+   "id": "KSR83-BUNDLE",
+   "title": "KSR-83 certified invention bundle",
+   "path": "clawx-site/evidence/ksr83-recursive-intelligence-breakthrough-2026-12-06",
+   "kind": "experiment_bundle",
+   "classification": "VERIFIED ARTIFACT INTEGRITY",
+   "evidence": {
+    "verifier": "verify_ksr83_offline.py",
+    "checks": "22/22",
+    "seeds": 16,
+    "arms": 10,
+    "generations": 6,
+    "merkle_root": "cc41d9ade667815be9f0c7e748bcf6ab8054562a56cbc99d8bd82cbd8f36c040",
+    "canonical_seal": "OMEGA-000002072",
+    "canonical_verdict": "ALLOWED"
+   },
+   "limitations": [
+    "review-time copy uses DENIED seal OMEGA-000002051",
+    "engine source withheld; novelty internal; no external judge"
+   ]
+  },
+  {
+   "id": "KSR92-BUNDLE",
+   "title": "KSR-92 shared mechanism discovery bundle",
+   "path": "clawx-site/evidence/ksr92-shared-mechanism-discovery-2026-12-07",
+   "kind": "experiment_bundle",
+   "classification": "VERIFIED ARTIFACT INTEGRITY",
+   "evidence": {
+    "verifier": "verify_ksr92_offline.py",
+    "checks": "15/15",
+    "seeds": 20,
+    "generations": 10,
+    "arms": 13,
+    "lineages": 260,
+    "merkle_root": "dfc7ff708cbb7c65efcbd3172d713f484df5a070508a5edcf09b8f71aa815eaa",
+    "seal": "OMEGA-000002065",
+    "verdict": "ALLOWED",
+    "salt_commitment_sha256": "c206dc04d77cf9f72ecae6fc5ebbde3a00ac7c7083a3e82181da6e6d331f8a34"
+   },
+   "limitations": [
+    "engine source withheld",
+    "zero-model-call claim scoped to this run only",
+    "second-order and compounding are informative nulls"
+   ]
+  },
+  {
+   "id": "IR-CHAIN",
+   "title": "Independent-review package chain",
+   "path": "cain-42-independent-review",
+   "kind": "review_package",
+   "classification": "VERIFIED ARTIFACT INTEGRITY",
+   "evidence": {
+    "chain_checks": "42/42",
+    "ksr83": "22/22",
+    "ksr92": "15/15",
+    "verifier_tamper": "18/18",
+    "attacks_rejected": "16/16",
+    "phase3_cells": "9/10 present or approximate",
+    "missing_cell": "SINGLE-GENERATION",
+    "contamination": "7/7 heuristic"
+   },
+   "limitations": [
+    "self-check, not independent review",
+    "contamination scan is heuristic; generator internal",
+    "SINGLE-GENERATION cell missing"
+   ]
+  },
+  {
+   "id": "IR-REANALYSIS",
+   "title": "Independent-code reanalysis of KSR-83/KSR-92",
+   "path": "cain-42-independent-review/analysis/REANALYSIS_RESULTS.json",
+   "kind": "reanalysis",
+   "classification": "VERIFIED ARTIFACT INTEGRITY",
+   "evidence": {
+    "ksr83_mean_ok": true,
+    "ksr83_p_ok": true,
+    "ksr92_mean_ok": true,
+    "ksr92_p_ok": true,
+    "ksr92_decisions_ok": true
+   },
+   "limitations": [
+    "independent code path but operated by the vendor",
+    "not an unaffiliated party; does not raise the independence level"
+   ]
+  },
+  {
+   "id": "IR-TAMPER",
+   "title": "Record-level adversarial tamper suite",
+   "path": "cain-42-independent-review/adversarial/TAMPER_TEST_RESULTS.json",
+   "kind": "security_test",
+   "classification": "FAILED",
+   "evidence": {
+    "tests": 7,
+    "passed": 6,
+    "tamper_detected": 4,
+    "self_consistent_forgery_accepted": true,
+    "claim_gate_passes": true,
+    "accepted_case": "T6 fully self-consistent forgery"
+   },
+   "limitations": [
+    "T6 accepted 22/22",
+    "record-level integrity is not truth",
+    "claim gate checks claims, not truth"
+   ]
+  },
+  {
+   "id": "IR-TSA",
+   "title": "Dual RFC 3161 timestamp anchor",
+   "path": "cain-42-independent-review/anchors/rfc3161",
+   "kind": "timestamp_anchor",
+   "classification": "VERIFIED ARTIFACT INTEGRITY",
+   "evidence": {
+    "checks": "11/11",
+    "tsas": [
+     "DigiCert",
+     "Sectigo"
+    ],
+    "digicert_time": "2026-12-07T11:53:57Z",
+    "sectigo_time": "2026-12-07T11:53:58Z"
+   },
+   "limitations": [
+    "review-time only; does not prove pre-run ordering",
+    "does not prove scientific truth or independent review"
+   ]
+  },
+  {
+   "id": "HELDOUT",
+   "title": "Held-out benchmark commitment and score",
+   "path": "cain-42-independent-review/benchmarks/heldout/run-2026-12-07",
+   "kind": "benchmark",
+   "classification": "UNVERIFIED",
+   "evidence": {
+    "commitment_sha256": "dfaad836dc028ef6df1de845fa5937722047e19a662522495c09047adb933610",
+    "tasks": 80,
+    "exact_accuracy": 0.2375,
+    "wilson95": [
+     0.15764672866774618,
+     0.34140778933840543
+    ]
+   },
+   "limitations": [
+    "commitment does not prove tasks were unseen",
+    "task generator internal; score is weak"
+   ]
+  },
+  {
+   "id": "CROSSGEN",
+   "title": "Reviewer-owned cross-generation instrument",
+   "path": "cain-42-independent-review/benchmarks/crossgen",
+   "kind": "instrument",
+   "classification": "SUPPORTED PRELIMINARY FINDING",
+   "evidence": {
+    "H1_inheritance_vs_reset": {
+     "effect": 0.2994791666666667,
+     "decision": "CONFIRMED"
+    },
+    "H2_adaptive_vs_random": {
+     "effect": 0.26106770833333337,
+     "decision": "CONFIRMED"
+    },
+    "H3_late_vs_early": {
+     "effect": -0.12760416666666669,
+     "decision": "NEGATIVE"
+    },
+    "H4_recursive_meta_vs_inheritance": {
+     "effect": -0.4557291666666667,
+     "decision": "NEGATIVE"
+    }
+   },
+   "limitations": [
+    "reviewer-owned synthetic substrate; not a CAIN experiment",
+    "supports first-order inheritance and rejects second-order RSI"
+   ]
+  },
+  {
+   "id": "AMANDA-1207",
+   "title": "Amanda 2026-12-07 scoped attestation",
+   "path": "EXTERNAL_REVIEW_STATUS.md",
+   "kind": "attestation",
+   "classification": "UNVERIFIED",
+   "evidence": {
+    "checks": 47,
+    "packaging": "3/3",
+    "offline_verifiers": "34/34",
+    "tamper": "10/12",
+    "ksr84r": "10/10",
+    "arms_bit_identical": "15/16",
+    "seeds": "1000-1007",
+    "independence_flag": false,
+    "paid_usd": 500,
+    "public_key": "yzmWfO1apIrOSmr3wGD/Xr7OGYw/6TtCX0ysUmUu3lQ="
+   },
+   "limitations": [
+    "signer-reported; environment not reproduced",
+    "independence NOT ESTABLISHED; paid review",
+    "3 private scripts not verified"
+   ]
+  },
+  {
+   "id": "AMANDA-1208",
+   "title": "Amanda 2026-12-08 expanded attestation",
+   "path": "integrations/huggingface-space/REVIEW_STATUS.json",
+   "kind": "attestation",
+   "classification": "UNVERIFIED",
+   "evidence": {
+    "repositories": 100,
+    "offline_verifiers": 165,
+    "presence_only_checks": 91,
+    "private_scripts_unverified": 3,
+    "commit_pins_present": false,
+    "independence_flag": false,
+    "paid_usd": 500
+   },
+   "limitations": [
+    "signature valid; independence NOT ESTABLISHED",
+    "91/165 are presence-only with 0 manifest hashes",
+    "no commit pins; exact replay impossible"
+   ]
+  },
+  {
+   "id": "REMEDIATION",
+   "title": "Fail-closed verifier remediation prototype",
+   "path": "branch cain42-fail-closed-remediation commit 7927665bb537dfaaff333eea7fe3ef6a0305ffef",
+   "kind": "remediation",
+   "classification": "SUPPORTED PRELIMINARY FINDING",
+   "evidence": {
+    "tests": "8/8",
+    "self_consistent_forgery_refused": true,
+    "clean_artifact_passes": true,
+    "scientific_mode_refuses_single_operator_key": true
+   },
+   "limitations": [
+    "prototype; not deployed on the main evidence path",
+    "single-key insider forgery remains possible; needs independent signature/quorum"
+   ]
+  },
+  {
+   "id": "DISCLOSURE",
+   "title": "This public disclosure package",
+   "path": "CAIN42_PUBLIC_DISCLOSURE_2026-12-11",
+   "kind": "disclosure",
+   "classification": "VERIFIED ARTIFACT INTEGRITY",
+   "evidence": {
+    "files": "listed in SHA256SUMS.txt"
+   },
+   "limitations": [
+    "self-published; not independent review",
+    "every claim is bounded by CLAIMS_AND_LIMITATIONS.md"
+   ]
+  }
+ ]
+}

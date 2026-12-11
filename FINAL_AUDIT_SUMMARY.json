@@ -1,0 +1,288 @@
+{
+ "schema": "cain42.final_audit_summary.v1",
+ "generated_at": "2026-12-11T17:45:00Z",
+ "disclosure_date": "2026-12-11",
+ "audit_commit": "19c08b36156357f66a409dc19f1e1cc9d40d5848",
+ "branch": "cain42-2027-products",
+ "remote": "https://github.com/cainstudio/Cain-42.git",
+ "remote_branch_sha": "23938acdcad3337e0ee0fcd3d4215f20f1890365",
+ "remediation_branch": "cain42-fail-closed-remediation",
+ "remediation_commit": "7927665bb537dfaaff333eea7fe3ef6a0305ffef",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "scientific_status": {
+  "AGI": "NOT ESTABLISHED",
+  "RSI": "EXPERIMENTAL",
+  "LEVEL_E": "NOT ESTABLISHED"
+ },
+ "verification_counts": {
+  "KSR-81R_offline_verifier": {
+   "checks": "15/15",
+   "manifest_entries": 66,
+   "merkle_root": "b1b436f131f69e78fafd4a556874eaa44e98ef1324db8d9b88436e6a8dcde0c5",
+   "report_merkle_root": "dce72f5cd62f04e9",
+   "report_manifest_entries": 65,
+   "report_matches_bundle": false
+  },
+  "KSR-83_offline_verifier": {
+   "checks": "22/22",
+   "merkle_root": "cc41d9ade667815be9f0c7e748bcf6ab8054562a56cbc99d8bd82cbd8f36c040",
+   "canonical_seal": "OMEGA-000002072",
+   "canonical_verdict": "ALLOWED",
+   "review_seal": "OMEGA-000002051",
+   "review_verdict": "DENIED"
+  },
+  "KSR-92_offline_verifier": {
+   "checks": "15/15",
+   "merkle_root": "dfc7ff708cbb7c65efcbd3172d713f484df5a070508a5edcf09b8f71aa815eaa",
+   "seal": "OMEGA-000002065",
+   "verdict": "ALLOWED"
+  },
+  "independent_review_chain": {
+   "checks": "42/42",
+   "all_required_checks_pass": true
+  },
+  "verifier_tamper_suite": {
+   "tests": "18/18",
+   "attacks_rejected": "16/16",
+   "pinned_test_key_forgery_accepted": true
+  },
+  "record_level_tamper_suite": {
+   "tests": 7,
+   "passed": 6,
+   "tamper_detected": 4,
+   "self_consistent_forgery_accepted": true,
+   "claim_gate_passes": true
+  },
+  "dual_tsa": {
+   "checks": "11/11",
+   "digicert": "2026-12-07T11:53:57Z",
+   "sectigo": "2026-12-07T11:53:58Z",
+   "scope": "review-time only"
+  },
+  "phase3_factorial": {
+   "cells_present_or_approximate": "9/10",
+   "missing": "SINGLE-GENERATION"
+  },
+  "contamination_scan": {
+   "checks": "7/7",
+   "heuristic_only": true
+  },
+  "heldout_benchmark": {
+   "tasks": 80,
+   "exact_accuracy": 0.2375,
+   "wilson95": [
+    0.15764672866774618,
+    0.34140778933840543
+   ]
+  },
+  "remediation_tests": {
+   "tests": "8/8",
+   "self_consistent_forgery_refused": true
+  }
+ },
+ "reproduction_results": {
+  "KSR81R_internal_40_seed": {
+   "seeds": "1000-1039",
+   "primary": "14/14",
+   "structural": "2/2",
+   "arms": 16,
+   "generations": 10,
+   "independent": false
+  },
+  "KSR81R_internal_replay": {
+   "seeds": "1000-1007",
+   "arms": "15/16 bit-identical",
+   "non_shuffled_mismatches": 0,
+   "shuffled_control_mismatches": 15,
+   "independent": false
+  },
+  "KSR81R_termux_rerun": {
+   "seeds": "40/40",
+   "primary": "14/14",
+   "structural": "2/2",
+   "deterministic_arms": "15/15",
+   "secondary_control_deviations": 6,
+   "independent": false,
+   "verified": false
+  },
+  "KSR143R_equal_compute": {
+   "seeds": "3000-3039",
+   "effect_at_1.001x": 0.04333333333333337,
+   "p": 0.00038213240226836476,
+   "sesoi": 0.05,
+   "decision": "NO_SECOND_ORDER_GAIN_AT_EQUAL_COMPUTE",
+   "effect_at_1.162x": -0.0066666666666666515,
+   "p_4x": 0.6041468376164254
+  },
+  "independent_offline_reanalysis": 0,
+  "independent_live_engine_reproductions": 0,
+  "independent_scientific_replications": 0
+ },
+ "hypothesis_verdicts": {
+  "KSR81R": {
+   "invention": "PASS_INTERNAL",
+   "novelty": "PASS_INTERNAL_PENDING_EXTERNAL",
+   "failure_directed": "PASS_INTERNAL",
+   "object_capability": "PASS_INTERNAL",
+   "research_efficiency": "QUALIFIED_PER_INVENTION",
+   "inheritance": "PASS_INTERNAL",
+   "meta_improver": "NOT_ESTABLISHED_AT_EQUAL_COMPUTE",
+   "cross_domain": "PASS_INTERNAL_NARROW",
+   "generational_improvement": "PASS_INTERNAL",
+   "compounding": "NOT_ESTABLISHED_AT_EQUAL_COMPUTE",
+   "reliability": "PASS_INTERNAL",
+   "independent_validation": "NOT_ESTABLISHED",
+   "external_reproduction": "NOT_ESTABLISHED"
+  },
+  "KSR83": {
+   "invention": "PASS",
+   "object_capability": "PASS",
+   "failure_directed": "PARTIAL",
+   "research_efficiency": "FAIL",
+   "second_order": "FAIL_BLOCKED",
+   "inheritance": "PASS",
+   "cross_domain_transfer": "FAIL",
+   "compounding": "FAIL",
+   "anti_plateau": "PARTIAL",
+   "reliability": "PASS",
+   "independent_novelty": "PENDING",
+   "independent_reproduction": "PENDING"
+  },
+  "KSR92": {
+   "structural_recovery": "PARTIAL",
+   "latent_mapping": "FAIL",
+   "shared_operator_identity": "FAIL",
+   "invariant_equivalence": "PARTIAL",
+   "identifiability": "PASS",
+   "reusable_mechanism": "PARTIAL",
+   "cross_task_transfer": "PARTIAL",
+   "cross_domain_transfer": "FAIL",
+   "causal_inheritance": "FAIL",
+   "discovery_efficiency": "FAIL",
+   "second_order": "FAIL",
+   "compounding": "FAIL",
+   "independent_novelty": "NOT_OBTAINED",
+   "independent_reproduction": "NOT_OBTAINED"
+  },
+  "AGI": "NOT_ESTABLISHED",
+  "RSI": "EXPERIMENTAL",
+  "LEVEL_E": "NOT_ESTABLISHED",
+  "universal_security": "NOT_ESTABLISHED"
+ },
+ "security_findings": {
+  "T6_self_consistent_forgery_accepted": true,
+  "T6_checks_passed": "22/22",
+  "signing_authority_provenance_checked": false,
+  "attacker_can_recompute_consistent_hashes": true,
+  "claim_gate_relies_on_attacker_metadata": true,
+  "missing_trust_anchors": [
+   "external key publication",
+   "independent second signature/quorum",
+   "pre-run RFC 3161 timestamp",
+   "transparency log",
+   "independent task generator",
+   "independent scorer",
+   "TEE/hardware attestation",
+   "COI/payment records",
+   "exact commit pins"
+  ],
+  "historical_evidence_modified": false,
+  "historical_forgery_demonstrated": false,
+  "remediation": {
+   "branch": "cain42-fail-closed-remediation",
+   "commit": "7927665bb537dfaaff333eea7fe3ef6a0305ffef",
+   "tests": "8/8",
+   "deployed": false
+  }
+ },
+ "external_review": {
+  "signed_external_attestations": 1,
+  "reviewer": "Amanda (1amanda-ctrl)",
+  "paid_usd": 500,
+  "signature_valid": true,
+  "independence_verified": false,
+  "scoped_checks_2026_12_07": 47,
+  "scoped_repositories_2026_12_08": 100,
+  "scoped_offline_verifiers_2026_12_08": 165,
+  "presence_only_checks": 91,
+  "private_scripts_unverified": 3,
+  "commit_pins_present": false,
+  "independent_offline_reanalysis": 0,
+  "independent_live_engine_reproductions": 0,
+  "independent_scientific_replications": 0,
+  "institutional_certifications": 0
+ },
+ "publication_status": {
+  "local_package": {
+   "status": "WRITTEN",
+   "path": "CAIN42_PUBLIC_DISCLOSURE_2026-12-11"
+  },
+  "cain_studio": {
+   "status": "LOCAL_PAGE_WRITTEN",
+   "path": "cainstudio-homepage/public-disclosure-2026-12-11.html",
+   "live_check": "PENDING"
+  },
+  "mcpgate": {
+   "status": "LOCAL_PAGE_WRITTEN",
+   "path": "platform-gateway/frontend/public-disclosure-2026-12-11.html",
+   "live_check": "PENDING"
+  },
+  "clawx": {
+   "status": "LOCAL_PAGE_WRITTEN",
+   "path": "clawx-site/public-disclosure-2026-12-11.html",
+   "live_check": "PENDING"
+  },
+  "huggingface_space": {
+   "status": "PENDING",
+   "target": "vicentenoriega/CAIN-42",
+   "path": "public-disclosure/"
+  },
+  "github_public_repo": {
+   "status": "REPO_CREATED",
+   "url": "https://github.com/cainstudio/cain42-public-disclosure",
+   "push": "PENDING"
+  },
+  "public_observatory": {
+   "status": "BANNER_LINKED",
+   "path": "clawx-site/rsi-observatory.html"
+  },
+  "public_cockpit": {
+   "status": "BANNER_LINKED",
+   "path": "clawx-site/rsi-cockpit.html"
+  },
+  "rsi_evidence_squares": {
+   "status": "POINTER_ADDED",
+   "path": "rsi-squares.json"
+  },
+  "publication_state": {
+   "status": "CORRECTED",
+   "path": "CAIN42_PUBLICATION_STATE.json"
+  }
+ },
+ "blockers": [
+  "No unaffiliated live-engine or reimplementation replication",
+  "Engine source withheld for KSR-83 and KSR-92",
+  "Paid review independence not established; 91/165 checks presence-only; 3 private scripts unverified",
+  "Record-level verifier accepts a self-consistent forgery; fail-closed prototype not deployed",
+  "No pre-run external timestamp of preregistrations",
+  "Held-out task generator not independently specified",
+  "Claimed KSR-81R commit a33ac0a48b125eaa810ad86d9411a6718c3bc6f0 does not exist",
+  "KSR-81R verification report does not match the current bundle (65 vs 66 entries)",
+  "40-seed Termux rerun raw logs and signed report not held",
+  "SINGLE-GENERATION factorial cell missing",
+  "KSR-92 reliability gate failed (1.43% vs <=1%)",
+  "reviewer_kit_rsi4 cannot run as shipped (missing MANIFEST.json/bundles)"
+ ],
+ "recommended_next_experiments": [
+  "Independent reimplementation of KSR-83 H1b on fresh finite algebras, with a fresh generator and scorer, preregistered and externally timestamped before the run",
+  "Equal-compute KSR-81R control with the library kept, on seeds independent of 0-5, 1000-1039, 2000-2039, 3000-3039 and 9999",
+  "SINGLE-GENERATION factorial cell at matched total compute",
+  "KSR-92 H1/H4 replication with an independent task generator and a blinded scorer",
+  "Deploy the fail-closed verifier on the main evidence path and re-verify every published bundle",
+  "Publish the 40-seed rerun raw logs and a signed reviewer report, or withdraw the reproduction claim",
+  "Replace the KSR-81R verification report with one that matches the current 66-entry bundle, or restore the 65-entry bundle",
+  "Establish an external public-key root and an independent countersignature/quorum for scientific-claim bundles",
+  "Run a blinded external novelty judge for KSR-83 primitives",
+  "Re-run a powered held-out benchmark; the current 23.75% exact accuracy is weak and should not be generalised"
+ ]
+}

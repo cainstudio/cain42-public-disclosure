@@ -1,0 +1,181 @@
+{
+ "schema": "cain42.reproduction_and_review_register.v1",
+ "generated_at": "2026-12-11T17:30:00Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "audit_commit": "19c08b36156357f66a409dc19f1e1cc9d40d5848",
+ "counts": {
+  "verified_artifact_integrity": 7,
+  "successful_fresh_reproduction_same_team": 1,
+  "independent_offline_reanalysis": 0,
+  "independent_live_engine_reproduction": 0,
+  "independent_scientific_replication": 0,
+  "signed_external_attestations": 1,
+  "external_reviewer_independence_verified": 0,
+  "paid_reviews": 1,
+  "self_consistent_forgeries_accepted": 1
+ },
+ "entries": [
+  {
+   "id": "R-01",
+   "activity": "KSR-81R 40-seed confirmatory run (seeds 1000-1039)",
+   "executor": "CAIN/FIRME (internal)",
+   "status": "SUPPORTED_PRELIMINARY_FINDING",
+   "result": "14/14 primary, 2/2 structural, 15/16 arms bit-identical",
+   "independent": false,
+   "evidence": "KSR81R_FINAL_REPORT.md; KSR81R_RAW_RESULTS/"
+  },
+  {
+   "id": "R-02",
+   "activity": "KSR-81R engine replay (seeds 1000-1007)",
+   "executor": "CAIN/FIRME (internal)",
+   "status": "SUCCESSFUL_FRESH_REPRODUCTION",
+   "result": "15/16 arms bit-identical; 0 non-shuffled mismatches; 15 mismatches in SHUFFLED_FAILURE_MEMORY",
+   "independent": false,
+   "evidence": "KSR84_KSR81R_ENGINE_REPLAY.json"
+  },
+  {
+   "id": "R-03",
+   "activity": "KSR-81R 40-seed Termux rerun",
+   "executor": "reviewer-reported, runner unconfirmed",
+   "status": "UNVERIFIED",
+   "result": "40/40 seeds, 14/14 primary, 2/2 structural, 6 secondary deviations",
+   "independent": false,
+   "evidence": "ksr81r-rerun.json; raw logs not held"
+  },
+  {
+   "id": "R-04",
+   "activity": "KSR-81R equal-compute control (KSR-143R phase 2b, seeds 3000-3039)",
+   "executor": "CAIN/FIRME (internal)",
+   "status": "FAILED",
+   "result": "+0.0433 at 1.001x compute (<0.05 SESOI); -0.0067 at 1.162x; NO_SECOND_ORDER_GAIN_AT_EQUAL_COMPUTE",
+   "independent": false,
+   "evidence": "artifacts/ksr143r/KSR143R_PHASE2B_REPORT.json"
+  },
+  {
+   "id": "R-05",
+   "activity": "KSR-83 offline record verification",
+   "executor": "this audit",
+   "status": "VERIFIED_ARTIFACT_INTEGRITY",
+   "result": "22/22 checks",
+   "independent": false,
+   "evidence": "evidence/ksr83/verify_ksr83_offline.py"
+  },
+  {
+   "id": "R-06",
+   "activity": "KSR-92 offline record verification",
+   "executor": "this audit",
+   "status": "VERIFIED_ARTIFACT_INTEGRITY",
+   "result": "15/15 checks",
+   "independent": false,
+   "evidence": "evidence/ksr92/verify_ksr92_offline.py"
+  },
+  {
+   "id": "R-07",
+   "activity": "Independent-review chain verification",
+   "executor": "this audit",
+   "status": "VERIFIED_ARTIFACT_INTEGRITY",
+   "result": "42/42 required checks",
+   "independent": false,
+   "evidence": "verification/VERIFICATION_REPORT.json"
+  },
+  {
+   "id": "R-08",
+   "activity": "Independent-code statistical reanalysis",
+   "executor": "vendor review package (not unaffiliated)",
+   "status": "VERIFIED_ARTIFACT_INTEGRITY",
+   "result": "all means/p/decisions match",
+   "independent": false,
+   "evidence": "analysis/REANALYSIS_RESULTS.json"
+  },
+  {
+   "id": "R-09",
+   "activity": "Amanda 2026-12-07 scoped offline review",
+   "executor": "Amanda (1amanda-ctrl), paid",
+   "status": "UNVERIFIED",
+   "result": "47 checks signer-reported; 10/12 tamper; independence flag false",
+   "independent": false,
+   "evidence": "EXTERNAL_REVIEW_STATUS.md; signed attestation"
+  },
+  {
+   "id": "R-10",
+   "activity": "Amanda 2026-12-08 expanded offline review",
+   "executor": "Amanda (1amanda-ctrl), paid",
+   "status": "UNVERIFIED",
+   "result": "100 repos / 165 verifiers signer-reported; 91 presence-only; no commit pins",
+   "independent": false,
+   "evidence": "REVIEW_STATUS.json"
+  },
+  {
+   "id": "R-11",
+   "activity": "Independent offline reanalysis by an unaffiliated party",
+   "executor": "none",
+   "status": "NOT_ESTABLISHED",
+   "result": "0",
+   "independent": null,
+   "evidence": "EXTERNAL_REVIEW_STATUS.md"
+  },
+  {
+   "id": "R-12",
+   "activity": "Independent live-engine reproduction",
+   "executor": "none",
+   "status": "NOT_ESTABLISHED",
+   "result": "0",
+   "independent": null,
+   "evidence": "EXTERNAL_REVIEW_STATUS.md"
+  },
+  {
+   "id": "R-13",
+   "activity": "Independent scientific replication",
+   "executor": "none",
+   "status": "NOT_ESTABLISHED",
+   "result": "0",
+   "independent": null,
+   "evidence": "EXTERNAL_REVIEW_STATUS.md"
+  },
+  {
+   "id": "R-14",
+   "activity": "Dual-TSA review-time timestamp",
+   "executor": "DigiCert + Sectigo; verified offline",
+   "status": "VERIFIED_ARTIFACT_INTEGRITY",
+   "result": "11/11; 2026-12-07 11:53:57/58Z",
+   "independent": true,
+   "evidence": "anchors/rfc3161; anchors/verify_rfc3161.py"
+  },
+  {
+   "id": "R-15",
+   "activity": "Record-level self-consistent forgery test",
+   "executor": "this audit on temporary copy",
+   "status": "FAILED",
+   "result": "T6 accepted 22/22; claim_gate_passes true",
+   "independent": false,
+   "evidence": "adversarial/TAMPER_TEST_RESULTS.json"
+  },
+  {
+   "id": "R-16",
+   "activity": "Fail-closed remediation regression suite",
+   "executor": "this audit on branch cain42-fail-closed-remediation",
+   "status": "SUPPORTED_PRELIMINARY_FINDING",
+   "result": "8/8 tests; self-consistent forgery refused",
+   "independent": false,
+   "evidence": "remediation/run_tests.sh; commit 7927665bb"
+  },
+  {
+   "id": "R-17",
+   "activity": "Held-out benchmark scoring",
+   "executor": "vendor review package",
+   "status": "FAILED",
+   "result": "80 tasks; exact accuracy 0.2375 (Wilson 0.158-0.341)",
+   "independent": false,
+   "evidence": "benchmarks/heldout/run-2026-12-07/SCORE.json"
+  },
+  {
+   "id": "R-18",
+   "activity": "Reviewer-owned cross-generation instrument",
+   "executor": "vendor review package (reviewer-owned instrument)",
+   "status": "SUPPORTED_PRELIMINARY_FINDING",
+   "result": "H1/H2 confirmed; H3/H4 negative",
+   "independent": false,
+   "evidence": "benchmarks/crossgen/RESULTS.json"
+  }
+ ]
+}

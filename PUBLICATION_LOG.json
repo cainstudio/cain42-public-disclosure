@@ -1,0 +1,78 @@
+{
+ "schema": "cain42.publication_log.v1",
+ "generated_at": "2026-12-11T17:50:00Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "policy": "A surface is marked successful only when the operation returned success. Local file writes are not live deployment.",
+ "surfaces": [
+  {
+   "surface": "local_package",
+   "operation": "write",
+   "status": "SUCCESS",
+   "detail": "CAIN42_PUBLIC_DISCLOSURE_2026-12-11/"
+  },
+  {
+   "surface": "cain_studio",
+   "operation": "write page + status + banner",
+   "status": "SUCCESS_LOCAL",
+   "detail": "cainstudio-homepage/public-disclosure-2026-12-11.html",
+   "live_check": "PENDING"
+  },
+  {
+   "surface": "mcpgate",
+   "operation": "write page + status + banner",
+   "status": "SUCCESS_LOCAL",
+   "detail": "platform-gateway/frontend/public-disclosure-2026-12-11.html",
+   "live_check": "PENDING"
+  },
+  {
+   "surface": "clawx",
+   "operation": "write page + status + banner",
+   "status": "SUCCESS_LOCAL",
+   "detail": "clawx-site/public-disclosure-2026-12-11.html",
+   "live_check": "PENDING"
+  },
+  {
+   "surface": "huggingface_space",
+   "operation": "upload folder",
+   "status": "PENDING",
+   "target": "vicentenoriega/CAIN-42",
+   "path": "public-disclosure/"
+  },
+  {
+   "surface": "github_public_repo",
+   "operation": "create + push",
+   "status": "PENDING",
+   "target": "cainstudio/cain42-public-disclosure"
+  },
+  {
+   "surface": "public_observatory",
+   "operation": "banner link",
+   "status": "SUCCESS_LOCAL",
+   "detail": "rsi-observatory.html"
+  },
+  {
+   "surface": "public_cockpit",
+   "operation": "banner link",
+   "status": "SUCCESS_LOCAL",
+   "detail": "rsi-cockpit.html"
+  },
+  {
+   "surface": "rsi_evidence_squares",
+   "operation": "add disclosure pointer",
+   "status": "SUCCESS_LOCAL",
+   "detail": "rsi-squares.json; history preserved"
+  },
+  {
+   "surface": "publication_state",
+   "operation": "correct overclaims, preserve previous values",
+   "status": "SUCCESS_LOCAL",
+   "detail": "CAIN42_PUBLICATION_STATE.json"
+  }
+ ],
+ "not_claimed": [
+  "live homepage banner",
+  "independent review",
+  "independent replication",
+  "pre-run timestamp"
+ ]
+}

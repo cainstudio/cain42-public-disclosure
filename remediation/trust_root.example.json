@@ -1,0 +1,17 @@
+{
+ "schema": "cain42.remediation.trust_root.v1",
+ "note": "Prototype external trust root. Replace with a root published out of band and signed by at least one unaffiliated party before treating any verdict as a scientific claim.",
+ "allowed_experiments": ["KSR92"],
+ "keys": {
+  "cain42/evidence/2026-12": {
+   "algorithm": "Ed25519",
+   "public_key_b64": "pmnOnd2Ea1+vWtXpAbzjIYFwU4bWPHWgj92Af4UVsPQ=",
+   "sha256_fingerprint": "a614abfea40591c67723e08d63f03dedfb824865a2ca614c4131cd81664c9256",
+   "role": "operator evidence signer (NOT independent)",
+   "status": "active",
+   "independent": false
+  }
+ },
+ "anchored_seals": {},
+ "timestamp_anchor": {}
+}
