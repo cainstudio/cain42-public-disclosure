@@ -235,12 +235,14 @@
   "huggingface_space": {
    "status": "SUCCESS",
    "url": "https://huggingface.co/spaces/vicentenoriega/CAIN-42/tree/main/public-disclosure",
-   "commit": "6b9e410988f463071476cc07e56813209855e73f"
+   "commit": "6b9e410988f463071476cc07e56813209855e73f",
+   "commit_kind": "initial upload commit"
   },
   "github_public_repo": {
    "status": "SUCCESS",
    "url": "https://github.com/cainstudio/cain42-public-disclosure",
-   "commit": "7d191cdd03c3fc06e1e486a60826bed43528bc85"
+   "commit": "7d191cdd03c3fc06e1e486a60826bed43528bc85",
+   "commit_kind": "initial publication commit"
   },
   "public_observatory": {
    "status": "BANNER_LINKED_LOCAL",

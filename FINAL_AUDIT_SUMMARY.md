@@ -167,8 +167,8 @@ vendor-logged and unverified.
 | CAIN Studio | **SUCCESS (live)** | `https://cainstudio.online/public-disclosure-2026-12-11.html` → HTTP 200, status line present |
 | MCPGate | **SUCCESS (live)** | `https://mcpgate.online/public-disclosure-2026-12-11.html` → HTTP 200, status line present |
 | ClawX | **SUCCESS (live)** | `https://clawx.click/public-disclosure-2026-12-11.html` → HTTP 200, status line present |
-| Hugging Face Space | **SUCCESS** | `vicentenoriega/CAIN-42` under `public-disclosure/`; commit `6b9e4109…` |
-| Public GitHub | **SUCCESS** | `https://github.com/cainstudio/cain42-public-disclosure`; commit `7d191cdd…` |
+| Hugging Face Space | **SUCCESS** | `vicentenoriega/CAIN-42` under `public-disclosure/`; initial commit `6b9e4109…` |
+| Public GitHub | **SUCCESS** | `https://github.com/cainstudio/cain42-public-disclosure`; initial commit `7d191cdd…` |
 | Public Observatory | **LOCAL LINK ONLY** | banner added to `rsi-observatory.html`; live homepage banner not observed |
 | Public Cockpit | **LOCAL LINK ONLY** | banner added to `rsi-cockpit.html`; live homepage banner not observed |
 | RSI evidence squares | **SUCCESS (local)** | `public_disclosure_2026_12_11` pointer added, history preserved |

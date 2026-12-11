@@ -41,7 +41,8 @@
    "target": "vicentenoriega/CAIN-42",
    "path": "public-disclosure/",
    "commit": "6b9e410988f463071476cc07e56813209855e73f",
-   "url": "https://huggingface.co/spaces/vicentenoriega/CAIN-42/tree/main/public-disclosure"
+   "url": "https://huggingface.co/spaces/vicentenoriega/CAIN-42/tree/main/public-disclosure",
+   "commit_kind": "initial upload commit (this log is in a later upload)"
   },
   {
    "surface": "github_public_repo",
@@ -49,7 +50,8 @@
    "status": "SUCCESS",
    "target": "cainstudio/cain42-public-disclosure",
    "commit": "7d191cdd03c3fc06e1e486a60826bed43528bc85",
-   "url": "https://github.com/cainstudio/cain42-public-disclosure"
+   "url": "https://github.com/cainstudio/cain42-public-disclosure",
+   "commit_kind": "initial publication commit (this log is in a later commit)"
   },
   {
    "surface": "public_observatory",
