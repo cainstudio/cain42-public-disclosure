@@ -288,5 +288,14 @@
   "Establish an external public-key root and an independent countersignature/quorum for scientific-claim bundles",
   "Run a blinded external novelty judge for KSR-83 primitives",
   "Re-run a powered held-out benchmark; the current 23.75% exact accuracy is weak and should not be generalised"
- ]
+ ],
+ "disclosure_commits": {
+  "main_repo_local_commit": "b57386324fdc53c9ba4dd97b93dd19f743ac7aee",
+  "public_package_initial_commit": "7d191cdd03c3fc06e1e486a60826bed43528bc85",
+  "public_package_latest_observed_snapshot": "c613c9a",
+  "huggingface_initial_commit": "6b9e410988f463071476cc07e56813209855e73f",
+  "huggingface_latest_observed_snapshot": "850ecdda95b190e1ad8fca4bb573f2df0426a19f",
+  "publication_state_correction_patch": "patches/CAIN42_PUBLICATION_STATE.correction.json",
+  "note": "Commit hashes are snapshots. The package content hash is in SHA256SUMS.txt."
+ }
 }

@@ -233,3 +233,25 @@ are recorded in `PUBLICATION_LOG.json`.
 
 Evidence before claims. Reproduction before recognition. Independent scrutiny
 before scientific acceptance.
+---
+
+## 12. Audit artifacts and publication commits
+
+| Item | Value |
+|---|---|
+| Main repository local disclosure commit | `b57386324fdc53c9ba4dd97b93dd19f743ac7aee` |
+| Public package initial commit | `7d191cdd03c3fc06e1e486a60826bed43528bc85` |
+| Public package latest observed snapshot | `c613c9a` |
+| Hugging Face initial commit | `6b9e410988f463071476cc07e56813209855e73f` |
+| Hugging Face latest observed snapshot | `850ecdda95b190e1ad8fca4bb573f2df0426a19f` |
+| Publication-state correction patch | `patches/CAIN42_PUBLICATION_STATE.correction.json` |
+
+The main repository's shared working tree already contained unrelated staged
+work. The disclosure was committed with `git commit --only` over the disclosure
+paths, so no other session's changes were included. The public package and the
+Hugging Face mirror are self-contained.
+
+The `CAIN42_PUBLICATION_STATE.json` correction is published as a patch file
+rather than folded into an unrelated working-tree commit. It changes only the
+public interpretation; no historical experiment record or seal is modified.
+
