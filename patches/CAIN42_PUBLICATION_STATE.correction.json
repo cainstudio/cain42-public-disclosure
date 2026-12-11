@@ -1,0 +1,17 @@
+{
+ "schema": "cain42.publication_state_correction.v1",
+ "generated_at": "2026-12-11T18:05:00Z",
+ "target": "CAIN42_PUBLICATION_STATE.json",
+ "why": "The public disclosure audit found that two public-state fields overstated independence.",
+ "previous_values": {
+  "review_milestones.independently_reviewed": true,
+  "review_milestones.independently_replicated_offline_artifact_statistical": true
+ },
+ "corrected_values": {
+  "review_milestones.independently_reviewed": false,
+  "review_milestones.independently_replicated_offline_artifact_statistical": false
+ },
+ "reason": "There is one paid, scoped, signed offline artifact review. Reviewer independence is NOT ESTABLISHED. Independent replications remain 0. 91 of the 165 logged checks were file-presence checks with 0 manifest hashes.",
+ "preserved": "No historical experiment record or seal is modified. The correction changes only the public interpretation.",
+ "note": "This patch file is published because the main repository's shared working tree already contained unrelated staged work; committing the whole status file would have mixed another session's changes into this disclosure."
+}
