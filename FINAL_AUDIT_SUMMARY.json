@@ -220,17 +220,20 @@
   "cain_studio": {
    "status": "SUCCESS_LIVE",
    "url": "https://cainstudio.online/public-disclosure-2026-12-11.html",
-   "http": 200
+   "http": 200,
+   "homepage_banner_observed": false
   },
   "mcpgate": {
    "status": "SUCCESS_LIVE",
    "url": "https://mcpgate.online/public-disclosure-2026-12-11.html",
-   "http": 200
+   "http": 200,
+   "homepage_banner_observed": false
   },
   "clawx": {
    "status": "SUCCESS_LIVE",
    "url": "https://clawx.click/public-disclosure-2026-12-11.html",
-   "http": 200
+   "http": 200,
+   "homepage_banner_observed": false
   },
   "huggingface_space": {
    "status": "SUCCESS",
@@ -245,14 +248,16 @@
    "commit_kind": "initial publication commit"
   },
   "public_observatory": {
-   "status": "BANNER_LINKED_LOCAL",
-   "path": "clawx-site/rsi-observatory.html",
-   "note": "live homepage banner not observed"
+   "status": "SUCCESS_LIVE",
+   "url": "https://clawx.click/rsi-observatory.html",
+   "http": 200,
+   "banner_observed": true
   },
   "public_cockpit": {
-   "status": "BANNER_LINKED_LOCAL",
-   "path": "clawx-site/rsi-cockpit.html",
-   "note": "live homepage banner not observed"
+   "status": "SUCCESS_LIVE",
+   "url": "https://clawx.click/rsi-cockpit.html",
+   "http": 200,
+   "banner_observed": true
   },
   "rsi_evidence_squares": {
    "status": "POINTER_ADDED",

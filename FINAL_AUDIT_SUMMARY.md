@@ -164,13 +164,13 @@ vendor-logged and unverified.
 | Surface | Status | Verification |
 |---|---|---|
 | Local package | **SUCCESS** | `CAIN42_PUBLIC_DISCLOSURE_2026-12-11/` |
-| CAIN Studio | **SUCCESS (live)** | `https://cainstudio.online/public-disclosure-2026-12-11.html` → HTTP 200, status line present |
-| MCPGate | **SUCCESS (live)** | `https://mcpgate.online/public-disclosure-2026-12-11.html` → HTTP 200, status line present |
-| ClawX | **SUCCESS (live)** | `https://clawx.click/public-disclosure-2026-12-11.html` → HTTP 200, status line present |
+| CAIN Studio | **SUCCESS (live)** | `https://cainstudio.online/public-disclosure-2026-12-11.html` → HTTP 200, status line present; homepage banner not observed |
+| MCPGate | **SUCCESS (live)** | `https://mcpgate.online/public-disclosure-2026-12-11.html` → HTTP 200, status line present; homepage banner not observed |
+| ClawX | **SUCCESS (live)** | `https://clawx.click/public-disclosure-2026-12-11.html` → HTTP 200, status line present; homepage banner not observed |
 | Hugging Face Space | **SUCCESS** | `vicentenoriega/CAIN-42` under `public-disclosure/`; initial commit `6b9e4109…` |
 | Public GitHub | **SUCCESS** | `https://github.com/cainstudio/cain42-public-disclosure`; initial commit `7d191cdd…` |
-| Public Observatory | **LOCAL LINK ONLY** | banner added to `rsi-observatory.html`; live homepage banner not observed |
-| Public Cockpit | **LOCAL LINK ONLY** | banner added to `rsi-cockpit.html`; live homepage banner not observed |
+| Public Observatory | **SUCCESS (live)** | `https://clawx.click/rsi-observatory.html` → HTTP 200, banner present |
+| Public Cockpit | **SUCCESS (live)** | `https://clawx.click/rsi-cockpit.html` → HTTP 200, banner present |
 | RSI evidence squares | **SUCCESS (local)** | `public_disclosure_2026_12_11` pointer added, history preserved |
 | `CAIN42_PUBLICATION_STATE.json` | **SUCCESS (local)** | overclaims corrected, previous values preserved |
 

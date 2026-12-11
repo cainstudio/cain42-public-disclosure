@@ -16,7 +16,8 @@
    "status": "SUCCESS_LIVE",
    "detail": "cainstudio-homepage/public-disclosure-2026-12-11.html",
    "live_check": "HTTP 200",
-   "live_url": "https://cainstudio.online/public-disclosure-2026-12-11.html"
+   "live_url": "https://cainstudio.online/public-disclosure-2026-12-11.html",
+   "homepage_banner_observed": false
   },
   {
    "surface": "mcpgate",
@@ -24,7 +25,8 @@
    "status": "SUCCESS_LIVE",
    "detail": "platform-gateway/frontend/public-disclosure-2026-12-11.html",
    "live_check": "HTTP 200",
-   "live_url": "https://mcpgate.online/public-disclosure-2026-12-11.html"
+   "live_url": "https://mcpgate.online/public-disclosure-2026-12-11.html",
+   "homepage_banner_observed": false
   },
   {
    "surface": "clawx",
@@ -32,7 +34,8 @@
    "status": "SUCCESS_LIVE",
    "detail": "clawx-site/public-disclosure-2026-12-11.html",
    "live_check": "HTTP 200",
-   "live_url": "https://clawx.click/public-disclosure-2026-12-11.html"
+   "live_url": "https://clawx.click/public-disclosure-2026-12-11.html",
+   "homepage_banner_observed": false
   },
   {
    "surface": "huggingface_space",
@@ -56,14 +59,20 @@
   {
    "surface": "public_observatory",
    "operation": "banner link",
-   "status": "SUCCESS_LOCAL",
-   "detail": "rsi-observatory.html"
+   "status": "SUCCESS_LIVE",
+   "detail": "rsi-observatory.html",
+   "live_url": "https://clawx.click/rsi-observatory.html",
+   "http": 200,
+   "banner_observed": true
   },
   {
    "surface": "public_cockpit",
    "operation": "banner link",
-   "status": "SUCCESS_LOCAL",
-   "detail": "rsi-cockpit.html"
+   "status": "SUCCESS_LIVE",
+   "detail": "rsi-cockpit.html",
+   "live_url": "https://clawx.click/rsi-cockpit.html",
+   "http": 200,
+   "banner_observed": true
   },
   {
    "surface": "rsi_evidence_squares",
@@ -89,6 +98,8 @@
   "disclosure_pages_http_200": true,
   "status_line_present_on_all_three": true,
   "homepage_banner_observed_live": false,
-  "homepage_banner_note": "The three live homepages are server-rendered/injected; the locally inserted index banner was not observed in the live HTML. The disclosure page itself is live and carries the status line. This is not claimed as a live homepage banner."
+  "homepage_banner_note": "The three live homepages are server-rendered/injected; the locally inserted index banner was not observed in the live HTML. The disclosure page itself is live and carries the status line. This is not claimed as a live homepage banner.",
+  "observatory_banner_observed": true,
+  "cockpit_banner_observed": true
  }
 }
